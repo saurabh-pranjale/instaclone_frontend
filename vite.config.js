@@ -5,8 +5,8 @@ export default defineConfig({
   plugins: [react()],
   server: {
     proxy: {
-      '/api': 'http://localhost:8000',
-      '/uploads': 'http://localhost:8000',
+      '/api': 'https://instaclone-5481.onrender.com',
+      '/uploads': 'https://instaclone-5481.onrender.com',
     }
   }
 })

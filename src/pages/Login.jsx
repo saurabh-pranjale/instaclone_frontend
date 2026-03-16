@@ -15,7 +15,7 @@ const Login = ({ setIsLoggedIn }) => {
     setLoading(true);
 
     try {
-      const res = await axios.post("http://localhost:8000/api/v1/login", {
+      const res = await axios.post("https://instaclone-5481.onrender.com/api/v1/login", {
         email,
         password,
       });
